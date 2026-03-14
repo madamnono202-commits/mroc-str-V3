@@ -1,0 +1,26 @@
+{
+  "projectName": "Zidni Store",
+  "projectType": "E-Commerce",
+  "projectLanguage": "fr+ar",
+  "targetAudience": "Moroccan consumers and businesses",
+  "brandTone": "professional, trustworthy, modern",
+  "domain": "zidnistore.ma",
+  "keywords": [
+    "e-commerce maroc",
+    "boutique en ligne",
+    "achat en ligne maroc",
+    "livraison maroc",
+    "paiement a la livraison",
+    "marketplace maroc"
+  ],
+  "categories": [
+    "Electronics",
+    "Fashion",
+    "Beauty",
+    "Home",
+    "Sports",
+    "Food",
+    "Kids",
+    "Auto"
+  ]
+}
